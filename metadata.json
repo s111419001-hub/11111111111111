@@ -1,0 +1,8 @@
+{
+  "name": "Café Note｜不限時咖啡廳地圖",
+  "description": "",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
